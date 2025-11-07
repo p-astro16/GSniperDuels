@@ -1,0 +1,14 @@
+{
+	"title": "Sniper Duels",
+	"type": "ServerContent",
+	"tags": [
+		"fun",
+		"gamemode",
+		"combat"
+	],
+	"ignore": [
+		"*.txt",
+		"*.md",
+		"LICENSE"
+	]
+}
